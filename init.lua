@@ -70,7 +70,7 @@ local lsp_servers = {
 	},
 	jsonls = {},
 	cmake = {
-		filetypes = {"cmake", "CMakeLists.txt"}
+		filetypes = {"cmake"}
 	},
 	csharp_ls = {},
 }
