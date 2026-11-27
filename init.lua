@@ -107,6 +107,7 @@ require('lazy').setup({
 				'c',
 				'php',
 				'json',
+				'bash',
 			}
 		end
 	},
