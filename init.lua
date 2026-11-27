@@ -254,8 +254,14 @@ require('lazy').setup({
 			}
 
 		}
-	}
+	},
 
+	{
+		-- Overscroll at the end of files.
+		'Aasim-A/scrollEOF.nvim',
+		event = { 'CursorMoved', 'WinScrolled' },
+		opts = {},
+	},
 })
 
 -------------------------
