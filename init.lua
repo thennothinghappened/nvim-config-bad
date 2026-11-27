@@ -85,11 +85,8 @@ end
 ---   Setup Plugins   ---
 -------------------------
 require('lazy').setup({
-	
 	--- Themes ---
-	{
-		'drewtempelmeyer/palenight.vim'
-	},
+	{'drewtempelmeyer/palenight.vim'},
 
 	--- Language Support ---
 	{
