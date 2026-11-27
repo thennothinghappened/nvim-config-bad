@@ -69,6 +69,7 @@ local lsp_servers = {
 		}
 	},
 	jsonls = {},
+	lemminx = {},
 	cmake = {
 		filetypes = {"cmake"}
 	},
