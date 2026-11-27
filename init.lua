@@ -275,7 +275,7 @@ vim.cmd.colorscheme('palenight')
 vim.opt.termguicolors = true		-- True-colour.
 vim.wo.number = true				-- Line numbers.
 vim.wo.rnu = true					-- Relative line numbers.
-vim.opt.colorcolumn = '80'			-- 80 char margin.
+vim.opt.colorcolumn = '100'			-- Margin/ruler.
 vim.go.scrolloff = 4				-- Autoscroll 4 lines before edge.
 vim.o.expandtab = false				-- Indent with tabs.
 vim.o.tabstop = 4					-- Tab stops (aligning tabs) char distance.
