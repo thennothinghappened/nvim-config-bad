@@ -299,6 +299,11 @@ vim.keymap.set('n', '<leader>f', telescope_builtin.find_files, {})
 vim.keymap.set('n', '<leader>g', telescope_builtin.live_grep, {})
 vim.keymap.set('n', '<leader>b', telescope_builtin.buffers, {})
 
+-- Don't clog up da jump list w/ paragraphs!!
+-- https://superuser.com/a/836924/937083
+vim.keymap.set('n', '}', ':<C-u>execute "keepjumps norm! " . v:count1 . "}"<CR>', { silent = true, noremap = true })
+vim.keymap.set('n', '{', ':<C-u>execute "keepjumps norm! " . v:count1 . "{"<CR>', { silent = true, noremap = true })
+
 -- Escape terminal with esc.
 -- https://github.com/LunarVim/LunarVim/issues/4007#issuecomment-1501087398
 vim.keymap.set('t', '<esc>', '<C-\\><C-n>')
